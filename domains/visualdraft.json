@@ -1,7 +1,7 @@
-{
-  "owner": {
-    "username": "soheek13"
-  },
+"owner": {
+  "username": "soheek13",
+  "email": "bca1236@naver.com"
+},
   "records": {
     "CNAME": "custom-domains.chatgpt.site."
   }
